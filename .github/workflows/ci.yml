@@ -15,7 +15,7 @@ jobs:
           version: 12.30.0
       - uses: actions/setup-node@v7
         with:
-          node-version: 26.15.0
+          node-version: 26.15.1
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
@@ -43,7 +43,7 @@ jobs:
           version: 12.30.0
       - uses: actions/setup-node@v7
         with:
-          node-version: 26.15.0
+          node-version: 26.15.1
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm add -D react@18 react-dom@18 @types/react@18 @types/react-dom@18
